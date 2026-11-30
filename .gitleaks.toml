@@ -36,6 +36,7 @@ regexes = [
   '''(?i)^noreply@''',
   '''(?i)^no-reply@''',
   '''(?i)@users\.noreply\.github\.com$''',
+  '''(?i)@noreply\.anthropic\.com$''',  # Akari agent commit identity, e.g. claude-agents@noreply.anthropic.com in CLAUDE.md
   '''(?i)@(?:[a-z0-9-]+\.)*example\.(?:com|org|net)$''',
   '''(?i)^billing-budget-alert@system\.gserviceaccount\.com$''',
 ]
