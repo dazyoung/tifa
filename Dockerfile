@@ -1,7 +1,7 @@
 # One image for both services; TIFA_ROLE (api | poller) picks the app at start-up.
 # Base images are pinned by digest (both stages use the same Python image); Dependabot proposes updates.
 
-FROM ghcr.io/astral-sh/uv:0.13.4@sha256:9f130421e930bfbdc563c00740466603f8723158e90297d07957c2294640262b AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 
 # ---- build: resolve the locked dependencies into /app/.venv, then install Tifa itself (not editable)
 FROM python:3.14.8-slim-trixie@sha256:a2b82f3c48559aa0a8446d9af49826b6e2b2016f4cd2afabfe6013ec53729170 AS build
